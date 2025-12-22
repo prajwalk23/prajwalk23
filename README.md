@@ -21,7 +21,7 @@
 
 ## 🎓 Education
 
-**Bachelor of Engineering (CSE)**  
+**Bachelor of Engineering (ECE)**  
 Malnad College of Engineering  
 📅 2021 – 2025
 
