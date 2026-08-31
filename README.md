@@ -25,14 +25,20 @@ Full Stack Developer at **Trrev Technology**, building production systems that h
 
 ---
 
-## 🚀 Featured Project
+## 🔨 Projects
 
-### [EventSnap AI](https://github.com/prajwalk23/eventsnap-ai) — AI Event Photo Platform
+### 📸 [EventSnap AI](https://github.com/prajwalk23/eventsnap-ai) — AI Event Photo Platform
 
 Studios upload DSLR photos → customers take a selfie → facial recognition AI finds their photos instantly.
 
 **Stack:** Laravel 12 · FastAPI · InsightFace · PostgreSQL + pgvector · Docker  
 → One-command deploy: `docker compose up -d`
+
+### 🏺 [Ceramica](https://github.com/prajwalk23/ceramica)
+E-commerce platform for ceramic products built with **Node.js** — catalog browsing, cart, auth, and secure checkout.
+
+### 🏠 [PGLife](https://github.com/prajwalk23/PGLife)
+Online PG accommodation booking platform using **PHP & MySQL** — listings, user accounts, and booking history.
 
 ---
 
