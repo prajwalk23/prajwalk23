@@ -25,6 +25,14 @@ Full Stack Developer at **Trrev Technology**, building production systems that h
 
 ---
 
+## 🌍 Open Source
+
+**[1Panel](https://github.com/1Panel-dev/1Panel)** — open-source Linux server management panel
+- Built **Manage DNS**: view, add, edit and delete records for Cloudflare, AliYun, AWS Route 53 and TencentCloud from inside the panel ([#14538](https://github.com/1Panel-dev/1Panel/pull/14538), merged)
+- Follow-up usability fix: record remarks shown in the table and a simpler Host field ([#14663](https://github.com/1Panel-dev/1Panel/pull/14663), merged)
+
+---
+
 ## 🔨 Projects
 
 ### 📸 [EventSnap AI](https://github.com/prajwalk23/eventsnap-ai) — AI Event Photo Platform
