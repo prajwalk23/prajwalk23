@@ -31,6 +31,10 @@ Full Stack Developer at **Trrev Technology**, building production systems that h
 - Built **Manage DNS**: view, add, edit and delete records for Cloudflare, AliYun, AWS Route 53 and TencentCloud from inside the panel ([#14538](https://github.com/1Panel-dev/1Panel/pull/14538), merged)
 - Follow-up usability fix: record remarks shown in the table and a simpler Host field ([#14663](https://github.com/1Panel-dev/1Panel/pull/14663), merged)
 
+**[rustyfiles](https://github.com/prajwalk23/rustyfiles)** (my fork of [gelenmedya/rustyfiles](https://github.com/gelenmedya/rustyfiles)) — a Rust file manager and File Explorer alternative
+- Added a task view with virtual desktops across multiple screens, and an edit mode for arranging the control centre
+- Added per-monitor brightness controls and quick buttons, and fixed tray icons disappearing after a program restarts
+
 ---
 
 ## 🔨 Projects
